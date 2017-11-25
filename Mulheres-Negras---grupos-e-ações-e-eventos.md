@@ -12,4 +12,6 @@ Lista de eventos - ações - grupos voltados exclusivamente para Mulheres Negras
 
 [#NegrasEmTI #minasprogramam](http://minasprogramam.com/category/negras/)
 
+http://www.mamu.net.br/ - mapea coletivos/movimentos feministas pelo Brasil
+
 
